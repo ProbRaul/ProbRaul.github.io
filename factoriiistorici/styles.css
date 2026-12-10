@@ -90,7 +90,7 @@ main{ flex:1; min-width:0; }
 .section h2{ font-size:clamp(1.7rem,3.4vw,2.5rem); line-height:1.1; }
 .section-lead{ margin-top:14px; font-size:1.04rem; opacity:0.82; }
 
-.media{ margin:34px 0 42px; min-width: 1000px;; }
+.media{ margin:34px 0 42px; }
 .media figcaption{ font-size:0.78rem; opacity:0.6; padding:9px 12px; border-top:1px solid var(--line); }
 
 .grid{
