@@ -2,7 +2,7 @@ html, body {
     padding: 0;
     margin: 0;
     background-color: rgb(240 229 219);
-    overflow: hidden;
+    overflow: auto;
     height: 100%;
 }
 
