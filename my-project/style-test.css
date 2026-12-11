@@ -500,7 +500,7 @@ html, body {
             "wrapper-grid"
             "imagine";
     min-height: auto;
-    overflow: auto;
+    overflow-y: auto;
   }
 
   #continut1 > img {
@@ -532,7 +532,7 @@ html, body {
             "lista"
             "imaginea";
     min-height: auto;
-    overflow: auto;
+    overflow-y: auto;
   }
 
   #continut3 {
@@ -540,7 +540,7 @@ html, body {
     grid-template-rows: auto auto;
     grid-template-areas: "lista1" "imaginea2";
     min-height: auto;
-    overflow: auto;
+    overflow-y: auto;
   }
 
   #continut3 > img {
